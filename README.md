@@ -30,7 +30,7 @@ I am a Computer Information Systems student at Holland College with an interest 
 
 ## Connect With Me 
 
-
+[LinkedIn](https://www.linkedin.com/in/nicolassullivan/)
 
 ---
 
