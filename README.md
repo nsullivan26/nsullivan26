@@ -1,16 +1,37 @@
-## Hi there 👋
+## Hi, I'm Nicolas Sullivan 👋
 
-<!--
-**nsullivan26/nsullivan26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Bilingual CIS Student | Web Development & Entrepreneurship 
 
-Here are some ideas to get you started:
+I am a Computer Information Systems student at Holland College with an interest in technology, entrepreneurship, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Based in Prince Edward Island, Canada
+- Studying Computer Information Systems
+- Expected graduation: 2028
+- Bilingual in English and French
+- Interested in web development and entrepreneurship
+
+## Technologies & Tools
+
+- HTML, CSS and Bootstrap
+- Java and JavaScript
+- MySQL and PHP
+- Linux and Windows
+- Git and GitHub
+- WebStorm and IntelliJ IDEA
+
+## Currently Learning 
+
+- Responsive Web Development
+- Object-Oriented Programming
+- Networking and Server Administration
+- Database Management
+
+## Connect With Me 
+
+
+
+---
+
+*Building skills, projects, and opportunities*
